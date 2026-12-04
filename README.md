@@ -1,6 +1,6 @@
 # Artur Vakhitov
 
-**AI Automation Engineer.** I build AI agents and products that run in production 24/7, from idea to deploy.
+**AI Engineer · AI agents & automation.** I build AI agent systems and products that run in production 24/7, from idea to deploy, working with AI coding agents (Claude Code).
 Based in Bali (UTC+8), working remote.
 
 **Stack:** Python · TypeScript · Astro · Cloudflare Workers (D1, KV, R2) · Vercel · Telegram bots and Mini Apps · Telethon · FastAPI · SQLite · Playwright · LLM APIs (Claude, OpenAI) · multi-agent orchestration · launchd / Railway
