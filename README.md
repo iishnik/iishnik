@@ -24,6 +24,16 @@ Based in Bali (UTC+8), working remote.
 
 **🏭 Content Factory: 19-agent pipeline** for social media content, from research to finished post
 
+## How I work
+
+I design the system and direct AI coding agents (Claude Code). My job is the architecture, the guardrails and keeping it running in production: agents work in isolated branches, every change passes automated gates, and people approve what leaves the system.
+
+## Open source
+
+- [og-cover-generator](https://github.com/iishnik/og-cover-generator): social cover images from Markdown frontmatter, with RTL support
+- [deploy-guard](https://github.com/iishnik/deploy-guard): verify protected pages before and after a deploy, roll back on mismatch
+- [claude-code-skills](https://github.com/iishnik/claude-code-skills): Claude Code skills for running AI agents unattended
+
 ---
 
 Most of this code lives in private repositories because it runs real products.
