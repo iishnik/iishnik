@@ -15,7 +15,7 @@ Based in Bali (UTC+8), working remote.
 - Every agent branch goes through a merge gate (build + tests) before it reaches `master`
 
 **🤖 Bali Afisha bot: event aggregator**
-- Collects events from 150+ public sources (Telegram channels and venue websites); an LLM extracts, normalizes and deduplicates them
+- Collects events from public Telegram channels and venue websites; an LLM extracts, normalizes and deduplicates them
 - Telegram bot + Mini App + bilingual newsletter
 
 **🛠 [iishnik.com](https://iishnik.com): AI studio site**
