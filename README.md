@@ -33,6 +33,7 @@ I design the system and direct AI coding agents (Claude Code). My job is the arc
 - [og-cover-generator](https://github.com/iishnik/og-cover-generator): social cover images from Markdown frontmatter, with RTL support
 - [deploy-guard](https://github.com/iishnik/deploy-guard): verify protected pages before and after a deploy, roll back on mismatch
 - [claude-code-skills](https://github.com/iishnik/claude-code-skills): Claude Code skills for running AI agents unattended
+- [ai-agents-in-production](https://github.com/iishnik/ai-agents-in-production): architecture notes from running 26 scheduled AI agents on a 13,000+ page site
 
 ---
 
